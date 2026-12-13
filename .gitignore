@@ -1,0 +1,9 @@
+.env
+.env.*
+!.env.example
+/data/*
+!/data/digest-full-screening-replay.sqlite3
+__pycache__/
+.venv/
+/AGENTS.md
+/docs/
